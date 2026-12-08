@@ -12,6 +12,8 @@
 
 游戏支持桌面鼠标和手机触控。主菜单的「玩法字典」提供操作说明、卡牌参数和可旋转的 3D 模型。点击扬声器旁的语言按钮可切换中英文。
 
+每张卡牌独立冷却，秒数等于星级加费用。鼠标悬停在城镇地标上可查看其名称。
+
 ## English
 
 [Play in your browser](https://jxj666.github.io/long-eagle-play/)
@@ -23,3 +25,5 @@
 3. Capture towns with ground units and upgrade your headquarters to unlock higher-tier cards.
 
 The game supports desktop mouse and mobile touch controls. Open the **Game Guide** from the main menu for controls, card stats, and rotatable 3D models. Use the language button beside the speaker to switch between English and Chinese.
+
+Each card cools down independently for its star tier plus its AP cost in seconds. Hover over a town landmark to see its name.
